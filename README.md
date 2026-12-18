@@ -9,7 +9,7 @@
 ---
 
 ### About Me
-I am a 6th-semester undergraduate student in **Science and Technology (BC&T)** and **Aerospace Engineering** at **Universidade Federal do ABC (UFABC)** in São Paulo, focused on software engineering, data analysis, and embedded systems.
+I am a undergraduate student in **Science and Technology (BC&T)** and **Aerospace Engineering** at **Universidade Federal do ABC (UFABC)** in São Paulo, focused on software engineering, data analysis, and embedded systems.
 
 - Member of the **Electrical team** at **Stratum GPDA**.
 - Building a solid foundation in **Python**, **C++**, and **Data Structures & Algorithms**.
@@ -42,6 +42,4 @@ I am a 6th-semester undergraduate student in **Science and Technology (BC&T)** a
   </a>
 </div>
 
-<!-- Rodapé colorido combinando com o topo -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
-
+<p>Or reach me directly at: <strong>beatriz.gushiken@aluno.ufabc.edu.br</strong></p>
