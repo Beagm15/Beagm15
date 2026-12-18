@@ -1,4 +1,3 @@
-## Hi there 👋
 <div align="center">
   <h1>Beatriz Gushiken Menezes</h1>
   <p>
@@ -11,6 +10,7 @@
 ### About Me
 I am a 6th-semester Science and Technology (BC&T) undergraduate student at **Universidade Federal do ABC (UFABC)** in São Paulo, focused on software engineering, data analysis, and embedded systems.
 
+- Member of the **Electrical team** at **Stratum GPDA**.
 - Building a solid foundation in **Python**, **C++**, and **Data Structures & Algorithms**.
 - Experience with microcontroller prototyping (**ESP32**), sensor calibration, and firmware development (**PlatformIO**).
 - Currently working on technical portfolio projects for software and data internships.
@@ -42,10 +42,10 @@ I am a 6th-semester Science and Technology (BC&T) undergraduate student at **Uni
 ### Connect
 
 <div align="left">
-  <a href="https://www.linkedin.com/in/SEU-LINKEDIN" target="_blank">
+  <a href="https://www.linkedin.com/in/beatriz-g-0579782a0/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:seuemail@exemplo.com">
+  <a href="mailto:beatriz.gushiken@aluno.ufabc.edu.br">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
