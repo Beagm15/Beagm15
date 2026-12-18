@@ -37,7 +37,7 @@ I am a 6th-semester undergraduate student in **Science and Technology (BC&T)** a
   <a href="https://www.linkedin.com/in/beatriz-g-0579782a0/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto: beatriz.gushiken@aluno.ufabc.edu.br">
+  <a href="mailto:beatriz.gushiken@aluno.ufabc.edu.br">
     <img src="https://img.shields.io/badge/Email-FF4D6D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
